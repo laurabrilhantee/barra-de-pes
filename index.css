@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 body{
-    background-color: violet    
+    background: linear-gradient(to right, rgb(227, 138, 227), rgb(217, 67, 217));  
 }
 header{
     right: 30%;
